@@ -231,6 +231,8 @@ In early 2023, Amazon purged the source page of any source older than mid 2020. 
 | Alexa Media Player for FireTV | 2026-03-23 | [1.0.68670.0_16456810 (16456810)](https://d1s31zyz7dcc2d.cloudfront.prod.ota-cloudfront.net/2026/3/23/c573363b-a291-46dd-8490-2c19f6e112b8/1774301523746-candidate_signed_AlexaMediaPlayer-Android-Runtime-FTV-armeabi-v7a-release.apk) | 49.1MB | c23c316a2d2c6021e3a48a60faa911e9 |
 | Alexa Media Player for FireTV | 2026-04-21 | [1.0.69406.0_16470810 (16470810)](https://d1s31zyz7dcc2d.cloudfront.prod.ota-cloudfront.net/2026/4/21/b3950394-42ff-436c-81ee-778dff2476f5/1776763366285-signed_AlexaMediaPlayer-Android-Runtime-FTV-armeabi-v7a-release_69406.apk) | 49.1MB | 09627dc42f679f2e88b2d133f895c66c |
 | Alexa Media Player for FireTV | 2026-06-08 | [1.0.70735.0_16488010 (16488010)](https://d1s31zyz7dcc2d.cloudfront.prod.ota-cloudfront.net/2026/6/8/3aae83b5-85e2-46ed-9964-0214cd529400/1780906984189-signed_AlexaMediaPlayer-Android-Runtime-FTV-armeabi-v7a-release.apk) | 49.2MB | 2c30ce1cd72a47d841ebdcbc0b992db9 |
+| Alexa Media Player for FireTV | 2026-11-13 | [1.0.74277.0_16527610 (16527610)](https://d1s31zyz7dcc2d.cloudfront.prod.ota-cloudfront.net/2026/11/13/9a394784-5aa8-4794-87d3-6e6194a9407c/1794547967892-signed_AlexaMediaPlayer-Android-Runtime-FTV-armeabi-v7a-release.apk) | 39.0MB | 7bf891bc919d761479d1c729b567b09a |
+| Alexa Media Player for FireTV | 2026-11-20 | [1.0.75476.0_16552110 (16552110)](https://d1s31zyz7dcc2d.cloudfront.prod.ota-cloudfront.net/2026/11/20/5a60abcc-b3bf-4e1b-9016-11b0412b150d/1795152522163-signed_AlexaMediaPlayer-Android-Runtime-FTV-armeabi-v7a-release_1.0.75476.0_16552110.apk) | 39.0MB | e3be29055896dd3a769815c4622b4026 |
 |||_com.amazon.alexamediaplayer.runtime.ftv_
 |<br>
 | Alexa Shopping on FireTV | 2021-04-21 | [2.0.147.0 (7033910)](https://d1s31zyz7dcc2d.cloudfront.net/539164335c11ca0caa3360651d6c340d/signed_AlexaShoppingOnFireTV-release_RC1.apk) | 7.2MB | eaad5890a4106b9eb3b68df952fc6c34 |
@@ -312,6 +314,7 @@ In early 2023, Amazon purged the source page of any source older than mid 2020. 
 | Amazon Kids | 2026-04-24 | [FreeTimeFTVApp_v3.49_Build-1.0.231680.0.15995 (349000210)](https://d1s31zyz7dcc2d.cloudfront.prod.ota-cloudfront.net/2026/4/24/516f0200-4b5b-4d63-a3bb-27c9d2a4071a/signed_FreeTimeFTVApp-release-VN-3.49_Build-1.0.231680.0.15995-VC-349000210.apk) | 10.2MB | e39b5d39c08efb8035438f5fca6f414d |
 | Amazon Kids | 2026-07-01 | [FreeTimeFTVApp_v3.51_Build-1.0.232457.0.16276 ()](https://d1s31zyz7dcc2d.cloudfront.prod.ota-cloudfront.net/2026/7/1/07aac08e-9e24-4c17-b5c8-68b2be0976a1/signed_FreeTimeFTVApp-release-VN-3.51_Build-1.0.232457.0.16276-VC-351005110.apk) | 10.2MB | 58e1ee4fbf4801bdf47c0000845c89a1 |
 | Amazon Kids | 2026-08-25 | [FreeTimeFTVApp_v3.53_Build-1.0.233071.0.16561 (353018210)](https://d1s31zyz7dcc2d.cloudfront.prod.ota-cloudfront.net/2026/8/25/e38f972d-cfbc-4252-9cb5-dafb9aaccd87/signed_FreeTimeFTVApp-release-VN-3.53_Build-1.0.233071.0.16561-VC-353018210.apk) | 10.6MB | 0bd11209385dc1873a8f47b406a66032 |
+| Amazon Kids | 2026-11-02 | [FreeTimeFTVApp_v3.55_Build-1.0.234808.0.16610 (355000410)](https://d1s31zyz7dcc2d.cloudfront.prod.ota-cloudfront.net/2026/11/2/3a4c58b7-bb0b-4bbb-90da-7d0aae1b7c34/signed_FreeTimeFTVApp-release-VN-3.55_Build-1.0.234808.0.16610-VC-355000410.apk) | 10.5MB | 5d8c66c5987b9ef8555d7501c3ba3142 |
 |||_com.amazon.tahoe_
 |<br>
 | Amazon Live Shopping | 2022-09-12 | [3.0.203781.0_2025210 (2025210)](https://d1s31zyz7dcc2d.cloudfront.net/cbf7089ae485cfc3c5e4f491130ce04a/MShopAndroidTV3PClient-release-signed_0909release.apk) | 21.4MB | db242a5f4e0a18181c2b07c3f8128249 | 
@@ -376,6 +379,8 @@ In early 2023, Amazon purged the source page of any source older than mid 2020. 
 | Amazon Music | 2026-10-12 | [26.10.0.4860 (426100010)](https://d1s31zyz7dcc2d.cloudfront.prod.ota-cloudfront.net/2026/10/12/682668bb-1485-4773-b507-31154987c74a/1791787614410-signed_DMTVAndroid-firetv-prod-arm32-release-26.10.0.4860.0.apk) | 43.9MB | 252679c3d54eabdabf3dc0238e4cf212 |
 | Amazon Music | 2026-10-16 | [26.10.1.4985 (426100110)](https://d1s31zyz7dcc2d.cloudfront.prod.ota-cloudfront.net/2026/10/16/99d12c9c-8fae-424f-9561-a2027b401636/1792146471311-signed_26.10.1.4985.0-DMTVAndroid-firetv-prod-arm32-release.apk) | 43.9MB | 3a9cadb233b0a3457483b29a2f289c36 |
 | Amazon Music | 2026-11-04 | [26.11.0.5193 (426110010)](https://d1s31zyz7dcc2d.cloudfront.prod.ota-cloudfront.net/2026/11/4/b8334369-a855-434e-9a63-73a369ff0e8c/1793761682854-signed_26.11.0.5193.0DMTVAndroid-firetv-prod-arm32-release.apk) | 43.6MB | b3fc0f561ff143a05f3832f1cc0a8a7d |
+| Amazon Music | 2026-11-12 | [26.11.1.5254 (426110110)](https://d1s31zyz7dcc2d.cloudfront.prod.ota-cloudfront.net/2026/11/12/954759bf-f8d5-4846-b066-f529e3d21313/1794469508160-signed_26.11.1.5254.0-DMTVAndroid-firetv-prod-arm32-release.apk) | 43.7MB | ccb934708e8145c62ca8f5d9d87df3a8 |
+| Amazon Music | 2026-12-02 | [26.12.0.5433 (426120010)](https://d1s31zyz7dcc2d.cloudfront.prod.ota-cloudfront.net/2026/12/2/e1ba8107-2965-4493-a9f9-9c9497e9a9dd/1796230524895-signed_26.12.0.5433.0-DMTVAndroid-firetv-prod-arm32-release.apk) | 44.1MB | f1c45a2e0b135382adcd4eec73ed2c2d |
 |||_com.amazon.bueller.music_
 |<br>
 | Amazon Photos | 2022-02-25 | [2.14.0-883278710 (883278710)](https://d1s31zyz7dcc2d.cloudfront.net/deefaf17cff14a2c0da5ddfff601aa18/com.amazon.bueller.photos.apk) | 16.5MB | e4479ac50b4956f9ee5b65720839cfd9 |
@@ -945,6 +950,7 @@ In early 2023, Amazon purged the source page of any source older than mid 2020. 
 | Prime Video | 2026-10-12 | [PVFTV-324.0104-L (324010410)](https://d1s31zyz7dcc2d.cloudfront.prod.ota-cloudfront.net/2026/10/12/11e675b7-6c02-4c9f-b792-ff0174ecf700/1791831055181-Signed_Firebat-pyro-release_324010410.apk) | 41.0MB | 143f8aaa912adf109550c0c4774c1ada |
 | Prime Video | 2026-10-16 | [PVFTV-325.0013-L (325001310)](https://d1s31zyz7dcc2d.cloudfront.prod.ota-cloudfront.net/2026/10/16/414056e0-b8f1-4506-abd9-0e04018f69cf/1792120736333-Signed_Firebat-pyro-release_325001310.apk) | 31.2MB | e13627fb1d3fc8df09732ffeb0573764 |
 | Prime Video | 2026-10-29 | [PVFTV-325.0016-L (325001610)](https://d1s31zyz7dcc2d.cloudfront.prod.ota-cloudfront.net/2026/10/29/48b3a5db-856c-4ce4-92bf-80298ad17e26/1793298127675-Signed_Firebat-pyro-release_325001610.apk) | 31.2MB | dd4d20ff890ad4516cbefc762414eba8 |
+| Prime Video | 2026-11-12 | [PVFTV-325.0018-L (325001810)](https://d1s31zyz7dcc2d.cloudfront.prod.ota-cloudfront.net/2026/11/12/38bfe524-e091-4002-9dbf-b16bf6aa2dde/1794519817080-Signed_Firebat-pyro-release_325001810.apk) | 31.3MB | 54d55c852e33b740ff5c68da219c7951 |
 |||_com.amazon.firebat_
 |<br>
 | Prism | 2022-04-25 | [1.2.489.0_100117310 (100117310)](https://d1s31zyz7dcc2d.cloudfront.net/32fd9b5943b3c3ca1730e00961aaa9ae/PrismAndroidService-release-signed-1.2.489.0.apk) | 2.4MB | 442d52e951faa96ba29d40dec5d0c165 |
@@ -1049,12 +1055,16 @@ In early 2023, Amazon purged the source page of any source older than mid 2020. 
 | Silk | 2026-09-10 | [138.18.2.0.7204.244.30 (1398502010)](https://d1s31zyz7dcc2d.cloudfront.prod.ota-cloudfront.net/2026/9/10/f874e4b0-a92d-43e9-8da7-ca8cb8e943df/1789035163869-signed_slate_fire_tv_v138_18_2_arm.apk) | 156.5MB | 4911652a719dc0911b7283ed9ed83311 |
 | Silk | 2026-10-07 | [138.19.9.0.7204.244.30 (1399509010)](https://d1s31zyz7dcc2d.cloudfront.prod.ota-cloudfront.net/2026/10/7/fa5c03ca-49a8-4f3f-9b5c-5ed9bf9feeec/1791369021159-signed_slate_fire_tv_v138_19_9_arm.apk) | 156.5MB | dacc2604c767e898e3d598288698dfbe |
 | Silk | 2026-10-26 | [138.20.3.0.7204.244.30 (1410503010)](https://d1s31zyz7dcc2d.cloudfront.prod.ota-cloudfront.net/2026/10/26/7045beca-cb0c-44cd-b5b7-a0cb928e2563/1793011154598-signed_slate_fire_tv_v138_20_3_arm.apk) | 156.5MB | ff6482404e467002c6250874c25896aa |
+| Silk | 2026-11-11 | [138.21.1.0.7204.244.30 (1411501010)](https://d1s31zyz7dcc2d.cloudfront.prod.ota-cloudfront.net/2026/11/11/17e7f051-a912-47b6-b8d8-23342e68ffd5/1794418618093-signed_slate_fire_tv_v138_21_1_arm.apk) | 156.5MB | 45ea3386dac7a4620bc06f5ad07e9e3e |
+| Silk | 2026-12-03 | [138.22.4.0.7204.244.30 (1412504010)](https://d1s31zyz7dcc2d.cloudfront.prod.ota-cloudfront.net/2026/12/3/9bf66158-9dde-4051-9c6a-77be0b5092fa/1796296231304-signed_slate_fire_tv_v138_22_4_arm.apk) | 156.5MB | f458edbafa14289956073d8fb5bae04b |
 |||_com.amazon.cloud9_
 |<br>	
 | SSDP Service | 2022-09-28 | [1.0.100053.00 (10005310) ](https://d1s31zyz7dcc2d.cloudfront.net/ac6746f4f1364d8d9a1346cc1114660c/SsdpService.apk) | 0.3MB | e27ecb0f81a23020db36d9e0d1ed6598 |
 |||_com.amazon.ssdpservice_
 |<br>
 | Storage Manager | 2023-08-31 | [1.0.254.0-com.amazon.storage.manager_1027310 (1027310)](https://d1s31zyz7dcc2d.cloudfront.prod.ota-cloudfront.net/80a29e018b6a5989cee532b015ec7834/signed_FireTVStorageManager-release4.apk) | 0.3MB | f0b7c150cf0e6842465e2a449a2ed16c |
+| Storage Manager | 2026-11-06 | [1.0.1086.0-com.amazon.storage.manager_1098010 (1098010)](https://d1s31zyz7dcc2d.cloudfront.prod.ota-cloudfront.net/2026/11/6/dd7166f8-2baa-4e0c-acc6-be8ce47e21eb/1793956210728-com.amazon.storage.manager-1098010.apk) | 0.5MB | 0d65c11bd37ba27ad83efcb871a1ac6a |
+| Storage Manager | 2026-11-14 | [1.0.1118.0-com.amazon.storage.manager_1100810 (1100810)](https://d1s31zyz7dcc2d.cloudfront.prod.ota-cloudfront.net/2026/11/14/331658fa-7e43-4441-8836-04d9407159f6/1794658332156-com.amazon.storage.manager-1100810.apk) | 0.5MB | e3fe949eadb8bc4e94494cf6ec017cca |
 |||_com.amazon.storage.manager_
 |<br>
 | Subscription Central | 2024-08-19 | [v8.10.33.1006 (100610)](https://d1s31zyz7dcc2d.cloudfront.prod.ota-cloudfront.net/2024/8/19/dd6771f1-ede3-4e94-91e3-fc2987c7631e/1724041207597-signed_Tigris-v1-final.apk) | 21.4MB | 8cbb88bbbf7c575ed76e4106e67d2756 |
