@@ -54,6 +54,7 @@ For other FireTV device firmware visit the following:<br>
 | 2026-02-21 | FireOS 7.7.1.2 (PS7712/5370) | [update-kindle-raven-PS7712_user_5370_0035199974020.bin](https://d1s31zyz7dcc2d.cloudfront.prod.ota-cloudfront.net/2026/2/24/1d4b58f1-3063-4e5e-a437-a0866286c40d/update-kindle-raven-PS7712_user_5370_0035199974020.bin) | 827.7MB | 0a39dc8474eb12b0b0f816fcd3b6d6ed 
 | 2026-03-12 | FireOS 7.7.1.2 (PS7712/5374) | [update-kindle-raven-PS7712_user_5374_0035199975044.bin](https://d1s31zyz7dcc2d.cloudfront.prod.ota-cloudfront.net/2026/3/12/629ea5ac-2d42-4b80-9c86-e6d01169103c/update-kindle-raven-PS7712_user_5374_0035199975044.bin) | 829.7MB | 9db30c1cd4125acdfc3569625ff67826 
 | 2026-04-04 | FireOS 7.7.1.3 (PS7713/5443) | [update-kindle-raven-PS7713_user_5443_0035334210436.bin](https://d1s31zyz7dcc2d.cloudfront.prod.ota-cloudfront.net/2026/4/4/fe01e0a0-2b05-4322-b338-5f17383b223b/update-kindle-raven-PS7713_user_5443_0035334210436.bin) | 834.5MB | 25c062dad618f45eb2e314046e98f5c0 
+| 2026-12-09 | FireOS 7.7.1.3 (PS7713.5462) | [update-kindle-raven-PS7713_user_5462_0035334215300.bin](https://d1s31zyz7dcc2d.cloudfront.prod.ota-cloudfront.net/2026/12/9/35448a16-a39b-4063-9c21-0b53a865a70d/update-kindle-raven-PS7713_user_5462_0035334215300.bin) | 835.2MB | a4bdef2e12b817954d5ca3e9a221d58e |
 
 Note: superscript v1-7 indicate bootloader version
 
@@ -106,6 +107,7 @@ Note: superscript v1-7 indicate bootloader version
 | <sub>2026-02-27</sub> | <sub>FireOS 7.7.1.1 (PS7711/5272)</sub> | <sub>FireOS 7.7.1.2 (PS7712/5370)</sub> | <sub>[update-raven-diff-PS7711.5272N_5272_0034763741316-to-PS7712_user_5370_0035199974020.bin](https://d1s31zyz7dcc2d.cloudfront.prod.ota-cloudfront.net/2026/2/27/ce7c1f8c-430f-4c99-86bc-a7507ca1149f/update-raven-diff-PS7711.5272N_5272_0034763741316-to-PS7712_user_5370_0035199974020.bin)</sub> | <sub>129.0MB</sub> | <sub>f93c2eb7f8b6bff1f11235a05f692f86</sub> |
 | <sub>2026-03-12</sub> | <sub>FireOS 7.7.1.2 (PS7712/5370)</sub> | <sub>FireOS 7.7.1.2 (PS7712/5374)</sub> | <sub>[update-raven-diff-PS7712.5370N_5370_0035199974020-to-PS7712_user_5374_0035199975044.bin](https://d1s31zyz7dcc2d.cloudfront.prod.ota-cloudfront.net/2026/3/12/4f586042-aeb6-4990-9bb5-9cc27246cc8d/update-raven-diff-PS7712.5370N_5370_0035199974020-to-PS7712_user_5374_0035199975044.bin)</sub> | <sub>34.9MB</sub> | <sub>08a5618aacd33cb482cc2d2eba07297e</sub> |
 | <sub>2026-04-17</sub> | <sub>FireOS 7.7.1.2 (PS7712/5374)</sub> | <sub>FireOS 7.7.1.3 (PS7713/5443)</sub> | <sub>[update-raven-diff-PS7712.5374N_5374_0035199975044-to-PS7713_user_5443_0035334210436.bin](https://d1s31zyz7dcc2d.cloudfront.prod.ota-cloudfront.net/2026/4/17/41b0b41c-b800-424d-b517-81b926389a2f/update-raven-diff-PS7712.5374N_5374_0035199975044-to-PS7713_user_5443_0035334210436.bin)</sub> | <sub>134.3MB</sub> | <sub>0f53a1812c6d0c367109d70b55e56249</sub> |
+| <sub>2026-12-11</sub> | <sub>FireOS 7.7.1.3 (PS7713/5443)</sub> | <sub>FireOS 7.7.1.3 (PS7713/5462)</sub> | <sub>[update-raven-diff-PS7713.5443N_5443_0035334210436-to-PS7713_user_5462_0035334215300.bin](https://d1s31zyz7dcc2d.cloudfront.prod.ota-cloudfront.net/2026/12/11/2cdb9088-55c5-4e92-9614-7fe5bca01284/update-raven-diff-PS7713.5443N_5443_0035334210436-to-PS7713_user_5462_0035334215300.bin)</sub>) | <sub>82.0MB</sub> | <sub>014864dfd3c94e59b1cb1c39ff6a7c76</sub> |
 
 
 
@@ -139,7 +141,11 @@ Note: superscript v1-7 indicate bootloader version
 | 2024-11-24 | FireOS 7.6.8.5 | [FireTVCubeGen2-7.6.8.5-20241124.tar.bz2](https://fireos-tv-src.s3.amazonaws.com/Op7kI5PEkq1tvmwoeEAgLpc0BY/FireTVCubeGen2-7.6.8.5-20241124.tar.bz2) | 1693.9MB | 2904ea0e8dfa4a8b5063437369434af2 |
 | 2025-03-14 | FireOS 7.6.9.0 | [FireTVCubeGen2-7.6.9.0-20250314.tar.bz2](https://fireos-tv-src.s3.amazonaws.com/jDZZcW9uDmu8gntUldALHCAfYv/FireTVCubeGen2-7.6.9.0-20250314.tar.bz2) | 2206.7MB | 3458f971e1cc6713c7def2da837bcf8c |
 | 2025-05-14 | FireOS 7.6.9.7 | [FireTVCubeGen2-7.6.9.7-20250514.tar.bz2](https://fireos-tv-src.s3.amazonaws.com/mSIBvt7NTV2EHC8FyOuC9SbovT/FireTVCubeGen2-7.6.9.7-20250514.tar.bz2) | 1550.0MB | 385a7fb053befc5d4e84d7838563b248 |
+| 2026-05-04 | FireOS 7.7.1.1 | [FireTVCubeGen2-7.7.1.1-20260511.tar.bz2](https://fireos-tv-src.s3.amazonaws.com/vU4kiTW9yCGr7aryNtS8wH1H7w/FireTVCubeGen2-7.7.1.1-20260511.tar.bz2) | 610.7MB | 2066562206cb3067e22545e39b027996 |
+| 2026-05-11 | FireOS 7.7.1.2 | [FireTVCubeGen2-7.7.1.2-20260504.tar.bz2](https://fireos-tv-src.s3.amazonaws.com/xaPtrJdCvZJzIhkNpa3ox82WB4/FireTVCubeGen2-7.7.1.2-20260504.tar.bz2) | 733.7MB | eb93a47f47af30c0b038d4c07bc3cb72 |
 | 2026-04-03 | FireOS 7.7.1.3 | [FireTVCubeGen2-7.7.1.3-20260403.tar.bz2](https://fireos-tv-src.s3.amazonaws.com/y4W28ez85jfTPV2jmshPV309bP/FireTVCubeGen2-7.7.1.3-20260403.tar.bz2) | 610.7MB | 21b2367ca13bc5ff4795edf31d758117 |
+
+
 
 
 Note: There are a couple mistakes on Amazon's <a href="https://www.amazon.com/gp/help/customer/display.html?nodeId=201452680">source code page</a>.<br>  
