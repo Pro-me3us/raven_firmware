@@ -55,6 +55,8 @@ For other FireTV device firmware visit the following:<br>
 | 2026-03-12 | FireOS 7.7.1.2 (PS7712/5374) | [update-kindle-raven-PS7712_user_5374_0035199975044.bin](https://d1s31zyz7dcc2d.cloudfront.prod.ota-cloudfront.net/2026/3/12/629ea5ac-2d42-4b80-9c86-e6d01169103c/update-kindle-raven-PS7712_user_5374_0035199975044.bin) | 829.7MB | 9db30c1cd4125acdfc3569625ff67826 
 | 2026-04-04 | FireOS 7.7.1.3 (PS7713/5443) | [update-kindle-raven-PS7713_user_5443_0035334210436.bin](https://d1s31zyz7dcc2d.cloudfront.prod.ota-cloudfront.net/2026/4/4/fe01e0a0-2b05-4322-b338-5f17383b223b/update-kindle-raven-PS7713_user_5443_0035334210436.bin) | 834.5MB | 25c062dad618f45eb2e314046e98f5c0 
 | 2026-12-09 | FireOS 7.7.1.3 (PS7713.5462) | [update-kindle-raven-PS7713_user_5462_0035334215300.bin](https://d1s31zyz7dcc2d.cloudfront.prod.ota-cloudfront.net/2026/12/9/35448a16-a39b-4063-9c21-0b53a865a70d/update-kindle-raven-PS7713_user_5462_0035334215300.bin) | 835.2MB | a4bdef2e12b817954d5ca3e9a221d58e |
+| com.amazon.raven.android.os | 2026-12-20 | [Fire OS 7.7.1.3 (PS7713.5463N/5463) (35334215556)](https://d1s31zyz7dcc2d.cloudfront.prod.ota-cloudfront.net/2026/12/20/d4a35cef-2c73-460d-9564-9a176342755b/update-kindle-raven-PS7713_user_5463_0035334215556.bin) | 835.2MB | 1acf1a331ab16f053947c08da587ac3a |
+
 
 Note: superscript v1-7 indicate bootloader version
 
